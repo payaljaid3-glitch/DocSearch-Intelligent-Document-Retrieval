@@ -7,3 +7,4 @@ nltk
 scikit-learn
 pymupdf
 python-docx
+openpyxl
